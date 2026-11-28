@@ -20,6 +20,10 @@
 
 **Versión:** 1.0
 
+**Video de sustentación:** https://drive.google.com/file/d/1F5WKAcgNpBG6CtV-jegmSes7jv5R4DpH/view?usp=sharing
+
+**Repositorio:** https://github.com/skards11/Simulacion/blob/main/AE4_Parqueadero
+
 > **Nota sobre los datos.** Todas las cifras de este documento son **simuladas**.
 > No provienen de registros reales del Centro Comercial Supercentro. El
 > enunciado entrega las distribuciones y los parámetros; el equipo construyó el
@@ -792,8 +796,7 @@ AE4_Parqueadero/
 │   └── test_simulation.py
 ├── docs/
 │   ├── documento_entrega.md
-│   ├── documento_entrega.docx
-│   └── guion_video_pitch.md
+│   └── documento_entrega.docx
 └── outputs/
     ├── replicas.csv
     ├── cajeros.csv
@@ -1005,6 +1008,6 @@ def evaluate_criteria(metrics):
 | **Total** | **100** | |
 
 > La versión PDF de la instrucción añade video de sustentación y repositorio
-> GitHub. El proyecto los deja preparados (`docs/guion_video_pitch.md`,
-> `README.md` y estructura de repositorio), pero la publicación en GitHub queda
-> pendiente por decisión del equipo.
+> GitHub. Ambos están disponibles en la portada de este documento:
+> **video:** https://drive.google.com/file/d/1F5WKAcgNpBG6CtV-jegmSes7jv5R4DpH/view?usp=sharing
+> y **repositorio:** https://github.com/skards11/Simulacion/blob/main/AE4_Parqueadero.

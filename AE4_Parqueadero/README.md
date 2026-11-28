@@ -7,8 +7,13 @@ exponenciales. El objetivo es decidir si la operación actual es suficiente o si
 conviene cambiar la cantidad de cajeros o la política de filas.
 
 **Asignatura:** Simulación — IUDigital
+
 **Integrantes:** Oscar Alonso De la Pava Suarez, Anderson Jesus Ospina Cardona,
 Kevin Andrés Valencia Daza
+
+**Video de sustentación:** https://drive.google.com/file/d/1F5WKAcgNpBG6CtV-jegmSes7jv5R4DpH/view?usp=sharing
+
+**Repositorio:** https://github.com/skards11/Simulacion/blob/main/AE4_Parqueadero
 
 > Todas las cifras son **simuladas**. El enunciado entrega los parámetros; este
 > repositorio construye, verifica, calibra y valida el modelo.
@@ -91,8 +96,7 @@ AE4_Parqueadero/
 │   └── test_simulation.py      # 31 pruebas automáticas
 ├── docs/
 │   ├── documento_entrega.md    # documento de entrega (Markdown)
-│   ├── documento_entrega.docx  # documento de entrega (Word)
-│   └── guion_video_pitch.md    # guion del video, 3:45, tres expositores
+│   └── documento_entrega.docx  # documento de entrega (Word)
 ├── outputs/                    # datos crudos, tablas, figuras y resumen
 └── requirements.txt
 ```
@@ -159,7 +163,8 @@ La comparación completa de los diez escenarios está en
 |---|---|
 | Documento (Word) | `docs/documento_entrega.docx` |
 | Documento (Markdown) | `docs/documento_entrega.md` |
-| Guion del video (3:45, 3 expositores) | `docs/guion_video_pitch.md` |
+| Video de sustentación | https://drive.google.com/file/d/1F5WKAcgNpBG6CtV-jegmSes7jv5R4DpH/view?usp=sharing |
+| Repositorio | https://github.com/skards11/Simulacion/blob/main/AE4_Parqueadero |
 | Resumen de la corrida | `outputs/resumen_ejecucion.md` |
 | Tablas de los cinco puntos | `outputs/punto1_*.csv` … `outputs/punto5_*.csv` |
 | Figuras (300 dpi) | `outputs/figuras/*.png` |
@@ -171,8 +176,9 @@ El documento Word se genera con `python scripts/build_docx.py`. Incluye portada,
 índice automático (actualizar con F9 en Word), 17 tablas, 10 figuras, numeración
 de páginas y el anexo de código Python comentado. Si el aula virtual exige el
 nombre `Apellido_Nombre_problemaParqueadero` o la extensión `.doc`, se renombra
-o se guarda una copia desde Word al momento de entregar. El guion del video
-reparte el contenido en tres bloques consecutivos: Oscar, Anderson y Kevin.
+o se guarda una copia desde Word al momento de entregar. El video de
+sustentación y el repositorio están enlazados en la portada del documento y al
+inicio de este README.
 
 ---
 
@@ -215,8 +221,8 @@ Principales archivos de salida:
 | Análisis del caso (V&V) | 15 | Sección 3.4; 9/9 pruebas, KS, M/M/1, M/G/1, Erlang C |
 | Estado transitorio | 15 | Sección 3.5; corte de 102 min y comparación |
 | Puntualidad | 5 | Fecha de entrega |
-| Repositorio GitHub | 10 | Pendiente de publicación por decisión del equipo |
-| Video | 10 | `docs/guion_video_pitch.md` |
+| Repositorio GitHub | 10 | https://github.com/skards11/Simulacion/blob/main/AE4_Parqueadero |
+| Video | 10 | https://drive.google.com/file/d/1F5WKAcgNpBG6CtV-jegmSes7jv5R4DpH/view?usp=sharing |
 
 ---
 
