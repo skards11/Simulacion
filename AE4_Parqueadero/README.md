@@ -172,13 +172,6 @@ La comparación completa de los diez escenarios está en
 | Código | `src/`, `main.py`, `scripts/` |
 | Pruebas | `tests/test_simulation.py` |
 
-El documento Word se genera con `python scripts/build_docx.py`. Incluye portada,
-índice automático (actualizar con F9 en Word), 17 tablas, 10 figuras, numeración
-de páginas y el anexo de código Python comentado. Si el aula virtual exige el
-nombre `Apellido_Nombre_problemaParqueadero` o la extensión `.doc`, se renombra
-o se guarda una copia desde Word al momento de entregar. El video de
-sustentación y el repositorio están enlazados en la portada del documento y al
-inicio de este README.
 
 ---
 
